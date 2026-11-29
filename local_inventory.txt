@@ -446,9 +446,9 @@ lagerplats_arsta	116218030080	out_of_stock	1339.00 SEK
 lagerplats_arsta	11654159	in_stock	899.00 SEK	
 lagerplats_arsta	11654357	in_stock	549.00 SEK	
 lagerplats_arsta	11656	in_stock	149.00 SEK	
-lagerplats_arsta	11665	in_stock	639.00 SEK	
 lagerplats_arsta	11665	in_stock	559.00 SEK	
-lagerplats_arsta	11669	in_stock	561.00 SEK	
+lagerplats_arsta	11665	in_stock	639.00 SEK	
+lagerplats_arsta	11669	out_of_stock	561.00 SEK	
 lagerplats_arsta	11670	out_of_stock	529.00 SEK	
 lagerplats_arsta	116915005000	in_stock	89.00 SEK	
 lagerplats_arsta	117001	in_stock	14995.00 SEK	13995.00 SEK
@@ -3171,7 +3171,7 @@ lagerplats_arsta	ECEPLSR3ORL02	in_stock	999.00 SEK
 lagerplats_arsta	ECNHG40115S	out_of_stock	209.00 SEK	
 lagerplats_arsta	ECNHG53C116I	in_stock	349.00 SEK	
 lagerplats_arsta	ECNHG53C116IS	in_stock	6049.00 SEK	
-lagerplats_arsta	ECNHG71C116I	in_stock	309.00 SEK	
+lagerplats_arsta	ECNHG71C116I	out_of_stock	309.00 SEK	
 lagerplats_arsta	ECNNX10C114I	in_stock	139.00 SEK	
 lagerplats_arsta	ECNNX10C114S	in_stock	2299.00 SEK	
 lagerplats_arsta	ECSHG2107228	in_stock	369.00 SEK	
@@ -3333,7 +3333,7 @@ lagerplats_arsta	ESTEF5002RV7AL	in_stock	219.00 SEK
 lagerplats_arsta	ESTEF5002RV8AL	in_stock	279.00 SEK	
 lagerplats_arsta	ESTEF5057RAL	in_stock	229.00 SEK	
 lagerplats_arsta	ESTEF5059RAL	in_stock	319.00 SEK	
-lagerplats_arsta	ESTEF505LBL	in_stock	229.00 SEK	
+lagerplats_arsta	ESTEF505LBL	out_of_stock	229.00 SEK	
 lagerplats_arsta	ESTEF5158RAL	in_stock	279.00 SEK	
 lagerplats_arsta	ESTR2000LIA	in_stock	1199.00 SEK	
 lagerplats_arsta	ESTR3000RIA	in_stock	1399.00 SEK	
