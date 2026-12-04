@@ -28,6 +28,15 @@ import sys
 from build_local_inventory import fetch, strip_q  # noqa: E402
 
 
+def parse_csv_table(text):
+    """Plattformens /feed/meta.csv (komma, citattecken) som lista av dictar."""
+    import csv
+    import io
+    rd = csv.DictReader(io.StringIO(text))
+    header = rd.fieldnames or []
+    return header, [{k: (v or "") for k, v in r.items() if k} for r in rd]
+
+
 def parse_tsv_table(text):
     """Hela Google-TSV:n som lista av dictar (alla kolumner)."""
     lines = text.split(chr(10))
@@ -101,7 +110,11 @@ def main():
     text = fetch(url).decode("utf-8", errors="replace")
     if re.search(r"administrators have been notified|Administratörerna har meddelats", text):
         raise SystemExit("FEL: feeden svarade med Abicarts felsida – katalogen skrivs INTE om.")
-    header, rows = parse_tsv_table(text)
+    first = text.lstrip().split(chr(10), 1)[0]
+    if chr(9) not in first and first.startswith("id,"):
+        header, rows = parse_csv_table(text)   # nya plattformen (fr.o.m. 4/12 2026)
+    else:
+        header, rows = parse_tsv_table(text)   # gamla Abicart-flodet
     if len(rows) < 500:
         # Samma skydd som lagerfeeden: en felsida far inte tomma katalogen.
         raise SystemExit(f"FEL: bara {len(rows)} rader i feeden – avbryter utan att skriva.")

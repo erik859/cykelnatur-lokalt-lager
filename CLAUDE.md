@@ -25,7 +25,16 @@
 
 Se `README.md` för full bakgrund (varför skriptet behövs, Merchant Center-koppling, mappning online→butik).
 
-## Status
+## Sedan 4/12 2026: nya plattformen är källan
+Abicart uppdateras inte längre (nya cykelnatur.se på Medusa sedan DNS-bytet 3/12). Workflowet hämtar nu
+`https://cykelnatur.se/feed/lokalt-lager.txt` rakt in i `local_inventory.txt` (samma kolumner) och bygger
+Meta-katalogen ur `https://cykelnatur.se/feed/meta.csv` (CSV-läsning i `build_meta_catalog.py`). Secret
+`FEED_URL` (Abicart) används inte längre av workflowet. `build_local_inventory.py` och `bing_submit.py
+--from-feed` läser fortfarande Abicart-format och är bara kvar som historik. Merchant Center ska läsa
+plattformens flöden direkt; repot kan stängas när Meta-katalogen pekar på plattformen (eller fått
+rea-etiketten där).
+
+## Status (före 4/12)
 **Inkopplad och i drift** (verifierat 2026-08-11). Merchant Center-konto 484697722,
 kompletterande datakälla `PRODUCTS_INVENTORY_FULL SOURCE 2` av typen "Lokalt
 produktlager". Google hämtar filen **00:00 svensk tid** varje dygn; senaste

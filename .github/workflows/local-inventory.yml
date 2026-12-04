@@ -23,19 +23,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Bygg lokal lagerfeed
-        env:
-          FEED_URL: ${{ secrets.FEED_URL }}
-          STORE_CODE: ${{ secrets.STORE_CODE }}
-          OUTPUT: local_inventory.txt
-          INCLUDE_OUT_OF_STOCK: "1"
-        run: python build_local_inventory.py
+      # Sedan 4/12 2026 bygger nya plattformen lagerflödet själv (Medusa-lagret).
+      # Merchant Center ska läsa https://cykelnatur.se/feed/lokalt-lager.txt direkt;
+      # kopian här håller den gamla raw-adressen färsk så länge någon källa pekar hit.
+      - name: Hämta lokalt lager från nya plattformen
+        run: |
+          curl -fsS --retry 3 -o ny.txt https://cykelnatur.se/feed/lokalt-lager.txt
+          rader=$(wc -l < ny.txt)
+          head -1 ny.txt | grep -q '^store_code' || { echo "FEL: oväntat format"; exit 1; }
+          [ "$rader" -gt 500 ] || { echo "FEL: bara $rader rader"; exit 1; }
+          mv ny.txt local_inventory.txt
+          echo "Lokalt lager: $rader rader"
 
       # Får aldrig stoppa lagerfeeden till Google: fel här = varning, inte stopp.
       - name: Bygg Meta-katalog (katalogannonser)
         continue-on-error: true
         env:
-          FEED_URL: ${{ secrets.FEED_URL }}
+          FEED_URL: https://cykelnatur.se/feed/meta.csv
           OUTPUT: meta_catalog.tsv
         run: python build_meta_catalog.py
 
