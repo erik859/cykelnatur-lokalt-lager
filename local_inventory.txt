@@ -509,7 +509,7 @@ lagerplats_arsta	101E-802-BK2	out_of_stock	46995.00 SEK
 lagerplats_arsta	101E-806-BK2	out_of_stock	49995.00 SEK	
 lagerplats_arsta	194	in_stock	59.00 SEK	
 lagerplats_arsta	206	in_stock	232.00 SEK	
-lagerplats_arsta	207	in_stock	207.00 SEK	
+lagerplats_arsta	207	limited_availability	207.00 SEK	
 lagerplats_arsta	208	limited_availability	195.00 SEK	
 lagerplats_arsta	209	out_of_stock	99.00 SEK	
 lagerplats_arsta	1TA00086	in_stock	59.00 SEK	
