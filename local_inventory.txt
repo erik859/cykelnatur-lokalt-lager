@@ -62,7 +62,7 @@ lagerplats_arsta	9052691152	in_stock	27995.00 SEK
 lagerplats_arsta	9062691551	out_of_stock	24995.00 SEK	
 lagerplats_arsta	9062691556	out_of_stock	24995.00 SEK	
 lagerplats_arsta	9062691547	out_of_stock	24995.00 SEK	
-lagerplats_arsta	9062692047	out_of_stock	25995.00 SEK	
+lagerplats_arsta	9062692047	limited_availability	25995.00 SEK	
 lagerplats_arsta	9062692051	out_of_stock	25995.00 SEK	
 lagerplats_arsta	9062692056	out_of_stock	25995.00 SEK	
 lagerplats_arsta	M269245002013	out_of_stock	30495.00 SEK	
@@ -208,7 +208,7 @@ lagerplats_arsta	916266624	out_of_stock	9995.00 SEK
 lagerplats_arsta	916266818	out_of_stock	9995.00 SEK	
 lagerplats_arsta	916266820	out_of_stock	9995.00 SEK	
 lagerplats_arsta	916266822	out_of_stock	9995.00 SEK	
-lagerplats_arsta	916266824	out_of_stock	9995.00 SEK	
+lagerplats_arsta	916266824	limited_availability	9995.00 SEK	
 lagerplats_arsta	916254121	limited_availability	12995.00 SEK	
 lagerplats_arsta	916254117	out_of_stock	12995.00 SEK	
 lagerplats_arsta	916254119	out_of_stock	11995.00 SEK	
@@ -254,7 +254,7 @@ lagerplats_arsta	241	in_stock	599.00 SEK
 lagerplats_arsta	242	out_of_stock	899.00 SEK	
 lagerplats_arsta	11600916.01	limited_availability	479.00 SEK	
 lagerplats_arsta	11101125	limited_availability	499.00 SEK	
-lagerplats_arsta	11654159	out_of_stock	899.00 SEK	
+lagerplats_arsta	11654159	limited_availability	899.00 SEK	
 lagerplats_arsta	11148969.02	limited_availability	289.00 SEK	
 lagerplats_arsta	11101080.01	in_stock	359.00 SEK	
 lagerplats_arsta	11654357	limited_availability	549.00 SEK	
@@ -329,7 +329,7 @@ lagerplats_arsta	4197700	out_of_stock	529.00 SEK
 lagerplats_arsta	4021700	out_of_stock	369.00 SEK	
 lagerplats_arsta	4021800	out_of_stock	371.00 SEK	
 lagerplats_arsta	4022000	out_of_stock	369.00 SEK	
-lagerplats_arsta	1506240000	limited_availability	439.00 SEK	
+lagerplats_arsta	1506240000	in_stock	439.00 SEK	
 lagerplats_arsta	11159273	out_of_stock	549.00 SEK	
 lagerplats_arsta	11654264	out_of_stock	2399.00 SEK	
 lagerplats_arsta	11654163	out_of_stock	949.00 SEK	
@@ -4968,7 +4968,7 @@ lagerplats_arsta	EBLT4000RL	in_stock	139.00 SEK
 lagerplats_arsta	2509011015241	in_stock	159.00 SEK	
 lagerplats_arsta	2509241548306	limited_availability	156.00 SEK	
 lagerplats_arsta	Y5XF98130	limited_availability	209.00 SEK	
-lagerplats_arsta	ICNE609010126I	limited_availability	519.00 SEK	
+lagerplats_arsta	ICNE609010126I	in_stock	519.00 SEK	
 lagerplats_arsta	ICNHG60111116Q	out_of_stock	389.00 SEK	
 lagerplats_arsta	ESMRT64MEC	out_of_stock	369.00 SEK	
 lagerplats_arsta	12503	out_of_stock	69.00 SEK	
