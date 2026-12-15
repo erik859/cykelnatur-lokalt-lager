@@ -3705,7 +3705,7 @@ lagerplats_arsta	5-710	in_stock	81.00 SEK
 lagerplats_arsta	69498	in_stock	123.00 SEK	
 lagerplats_arsta	41-704	limited_availability	219.00 SEK	
 lagerplats_arsta	62640	limited_availability	159.00 SEK	
-lagerplats_arsta	60810	limited_availability	234.00 SEK	
+lagerplats_arsta	60810	out_of_stock	234.00 SEK	
 lagerplats_arsta	42-6280	limited_availability	234.00 SEK	
 lagerplats_arsta	60822	limited_availability	122.00 SEK	
 lagerplats_arsta	52-176	limited_availability	66.00 SEK	
