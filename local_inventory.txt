@@ -3666,7 +3666,7 @@ lagerplats_arsta	18-639-9519	limited_availability	219.00 SEK
 lagerplats_arsta	18-BCR-1150	in_stock	819.00 SEK	
 lagerplats_arsta	73-40-002	limited_availability	269.00 SEK	
 lagerplats_arsta	18-BTL-4503	in_stock	109.00 SEK	
-lagerplats_arsta	18-BLS-153C	limited_availability	649.00 SEK	
+lagerplats_arsta	18-BLS-153C	out_of_stock	649.00 SEK	
 lagerplats_arsta	18-BHS-0309	limited_availability	399.00 SEK	
 lagerplats_arsta	442012	limited_availability	599.00 SEK	
 lagerplats_arsta	442040	in_stock	379.00 SEK	
