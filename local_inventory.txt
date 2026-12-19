@@ -3157,10 +3157,10 @@ lagerplats_arsta	68045	limited_availability	382.00 SEK
 lagerplats_arsta	69500	in_stock	775.00 SEK	
 lagerplats_arsta	69501	in_stock	775.00 SEK	
 lagerplats_arsta	BB1WB0112	limited_availability	131.00 SEK	
-lagerplats_arsta	BIKE_PRO_2XL	limited_availability	509.00 SEK	
+lagerplats_arsta	BIKE_PRO_2XL	out_of_stock	509.00 SEK	
 lagerplats_arsta	BIKE_PRO_M	in_stock	509.00 SEK	
 lagerplats_arsta	BIKE_PRO_XL	limited_availability	509.00 SEK	
-lagerplats_arsta	BIKE_XL	in_stock	382.00 SEK	
+lagerplats_arsta	BIKE_XL	limited_availability	382.00 SEK	
 lagerplats_arsta	BSFB5018	limited_availability	216.00 SEK	
 lagerplats_arsta	D-011240	in_stock	77.00 SEK	
 lagerplats_arsta	DBP-01	limited_availability	169.00 SEK	
@@ -4625,7 +4625,7 @@ lagerplats_arsta	1240A	out_of_stock	39.00 SEK
 lagerplats_arsta	C9400301	out_of_stock	1895.00 SEK	
 lagerplats_arsta	2509241548903	in_stock	76.00 SEK	
 lagerplats_arsta	2509241547468	limited_availability	411.00 SEK	
-lagerplats_arsta	BIKE_TU	out_of_stock	375.00 SEK	
+lagerplats_arsta	BIKE_TU	in_stock	375.00 SEK	
 lagerplats_arsta	250717124698	out_of_stock	189.00 SEK	
 lagerplats_arsta	2509241547815	limited_availability	695.00 SEK	
 lagerplats_arsta	18-BCB-96	out_of_stock	199.00 SEK	
