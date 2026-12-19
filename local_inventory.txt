@@ -5069,7 +5069,7 @@ lagerplats_arsta	ECSHG2107232	limited_availability	369.00 SEK
 lagerplats_arsta	ESGC30017DAAL	limited_availability	2049.00 SEK	
 lagerplats_arsta	ESMRT66SSP	in_stock	2799.00 SEK	
 lagerplats_arsta	IBTE8010ALA	limited_availability	8149.00 SEK	
-lagerplats_arsta	IBTE8014AA	limited_availability	6599.00 SEK	
+lagerplats_arsta	IBTE8014AA	out_of_stock	6599.00 SEK	
 lagerplats_arsta	IOT41SP50ML	limited_availability	1349.00 SEK	
 lagerplats_arsta	OXFORDOF246	limited_availability	169.00 SEK	
 lagerplats_arsta	SR84F2DR0A08X14	limited_availability	759.00 SEK	
