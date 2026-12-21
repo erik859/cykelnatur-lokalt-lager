@@ -639,7 +639,7 @@ lagerplats_arsta	2100748	out_of_stock	240.00 SEK
 lagerplats_arsta	2100756	out_of_stock	120.00 SEK	
 lagerplats_arsta	IEWEC300A	limited_availability	559.00 SEK	
 lagerplats_arsta	IECE80041A	in_stock	1599.00 SEK	
-lagerplats_arsta	3050817072	limited_availability	121.00 SEK	
+lagerplats_arsta	3050817072	out_of_stock	121.00 SEK	
 lagerplats_arsta	ISMBCR2	limited_availability	1699.00 SEK	
 lagerplats_arsta	C8705058-02	in_stock	599.00 SEK	
 lagerplats_arsta	C8705058-03	in_stock	729.00 SEK	
