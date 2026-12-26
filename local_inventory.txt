@@ -1784,7 +1784,7 @@ lagerplats_arsta	00 7018 148 001	out_of_stock	2995.00 SEK
 lagerplats_arsta	00 7018 148 005	out_of_stock	2995.00 SEK	
 lagerplats_arsta	00 7018 144 004	out_of_stock	3995.00 SEK	
 lagerplats_arsta	ISCE5000A	in_stock	1299.00 SEK	
-lagerplats_arsta	ISCE6100DI	in_stock	1849.00 SEK	
+lagerplats_arsta	ISCE6100DI	limited_availability	1849.00 SEK	
 lagerplats_arsta	ISCE8000B	out_of_stock	2299.00 SEK	
 lagerplats_arsta	ISCE7000G	limited_availability	1849.00 SEK	
 lagerplats_arsta	ISCEM800D	out_of_stock	2499.00 SEK	
